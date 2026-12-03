@@ -5,6 +5,27 @@
         <description>Updates to Bukku, the browser launcher for macOS.</description>
         <language>en</language>
         <item>
+            <title>Bukku 1.3.0</title>
+            <pubDate>Thu, 03 Dec 2026 06:00:39 +0000</pubDate>
+            <sparkle:version>4</sparkle:version>
+            <sparkle:shortVersionString>1.3.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.5</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3>New</h3>
+<ul>
+<li>🛡️ Share anonymous crash reports: turn it on in Settings › General › Privacy to send anonymous crash reports. Off by default.</li>
+</ul>
+<h3>Improved</h3>
+<ul>
+<li>✨ Bookmarks are read again each time you open the launcher, so new ones show up straight away.</li>
+</ul>
+<h3>Fixed</h3>
+<ul>
+<li>🐛 The App Store purchase sheet correctly appears in front of the Activate window.</li>
+<li>🐛 Fixed launcher &quot;lower&quot; position on screen, so the footer is not overflowing.</li>
+</ul>]]></description>
+            <enclosure url="https://aleksgorbenko.dev/apps/bukku/download/v1.3.0/Bukku-1.3.0.dmg" length="8325254" type="application/octet-stream" sparkle:edSignature="UP+JD1PT8h02a6D7+yNvARXefbSmzAL2TmulGxMwTeA1gf635qxp23CENyNr9xsWDGAjvuI1v6xB5IvJ1xEuAg=="/>
+        </item>
+        <item>
             <title>Bukku 1.2.0</title>
             <pubDate>Tue, 17 Nov 2026 15:29:36 +0000</pubDate>
             <sparkle:version>3</sparkle:version>
